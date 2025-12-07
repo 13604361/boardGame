@@ -1,0 +1,286 @@
+/* 全局样式重置 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+/* 页面基础样式 */
+body {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    min-height: 100vh;
+    padding: 16px;
+}
+
+/* 容器样式 */
+.container {
+    max-width: 500px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(31, 38, 135, 0.1);
+    overflow: hidden;
+}
+
+/* 头部导航 */
+.header {
+    background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 16px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header h1 {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.back-home {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.back-home i {
+    font-size: 18px;
+}
+
+/* 主页游戏列表 */
+.game-list {
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.game-card {
+    background: white;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    padding: 20px 16px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    text-decoration: none;
+    color: #333;
+}
+
+.game-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+    border-color: #667eea;
+}
+
+.game-card .icon {
+    font-size: 32px;
+    margin-bottom: 12px;
+    color: #667eea;
+}
+
+.game-card h3 {
+    font-size: 18px;
+    margin-bottom: 6px;
+}
+
+.game-card p {
+    font-size: 12px;
+    color: #666;
+}
+
+/* 游戏页面通用样式 */
+.game-page {
+    padding: 20px;
+}
+
+.game-title {
+    font-size: 22px;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.reset-btn {
+    display: block;
+    margin: 20px auto;
+    background: #764ba2;
+    color: white;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.2s ease;
+}
+
+.reset-btn:hover {
+    background: #6b429e;
+}
+
+.game-status {
+    text-align: center;
+    margin: 16px 0;
+    font-size: 18px;
+    color: #333;
+}
+
+/* 井字棋样式 */
+.tic-tac-toe {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    max-width: 300px;
+    margin: 0 auto;
+}
+
+.ttt-cell {
+    width: 100%;
+    aspect-ratio: 1/1;
+    background: #f8f9fa;
+    border: 2px solid #dee2e6;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 36px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.ttt-cell:hover {
+    background: #e9ecef;
+}
+
+.ttt-cell.x {
+    color: #667eea;
+}
+
+.ttt-cell.o {
+    color: #e53e3e;
+}
+
+/* 2048样式 */
+.game-2048 {
+    max-width: 320px;
+    margin: 0 auto;
+}
+
+.score-container {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 16px;
+}
+
+.score-box {
+    background: #eee;
+    padding: 8px 16px;
+    border-radius: 8px;
+    text-align: center;
+    flex: 1;
+    margin: 0 8px;
+}
+
+.score-box h4 {
+    font-size: 12px;
+    color: #666;
+}
+
+.score-box p {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.grid-2048 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    background: #bbada0;
+    padding: 8px;
+    border-radius: 8px;
+}
+
+.cell-2048 {
+    width: 100%;
+    aspect-ratio: 1/1;
+    background: #cdc1b4;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    font-weight: bold;
+    color: #776e65;
+}
+
+/* 石头剪刀布样式 */
+.rps-game {
+    max-width: 300px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.choices {
+    display: flex;
+    justify-content: space-around;
+    margin: 24px 0;
+}
+
+.choice-btn {
+    background: white;
+    border: 2px solid #667eea;
+    border-radius: 50%;
+    width: 80px;
+    height: 80px;
+    font-size: 32px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.choice-btn:hover {
+    background: #667eea;
+    color: white;
+    transform: scale(1.1);
+}
+
+.rps-result {
+    margin: 24px 0;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.rps-hands {
+    display: flex;
+    justify-content: space-around;
+    margin: 24px 0;
+}
+
+.hand {
+    font-size: 48px;
+    padding: 16px;
+    background: #f8f9fa;
+    border-radius: 8px;
+}
+
+/* 响应式适配 */
+@media (max-width: 400px) {
+    .game-list {
+        grid-template-columns: 1fr;
+    }
+
+    .ttt-cell {
+        font-size: 28px;
+    }
+
+    .choice-btn {
+        width: 70px;
+        height: 70px;
+        font-size: 28px;
+    }
+}

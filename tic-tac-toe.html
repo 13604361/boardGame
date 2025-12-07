@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>井字棋 - 迷你桌游馆</title>
+    <link rel="stylesheet" href="https://cdn.bootcdn.net/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="boardGame/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <a href="boardGame/index.html" class="back-home">
+                <i class="fas fa-arrow-left"></i> 返回主页
+            </a>
+            <h1>井字棋</h1>
+        </div>
+        <div class="game-page">
+            <div class="game-status" id="tttStatus">轮到 X 下棋</div>
+            <div class="tic-tac-toe" id="ticTacToeBoard">
+                <!-- 动态生成棋盘 -->
+            </div>
+            <button class="reset-btn" onclick="resetTicTacToe()">重新开始</button>
+        </div>
+    </div>
+    <script src="boardGame/js/tictactoe.js"></script>
+</body>
+</html>
